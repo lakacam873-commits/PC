@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05070b">
+  <meta name="description" content="NEXORA — Digital creator portfolio.">
+  <title>NEXORA — Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">N<span>/</span>X</div>
+    <div class="loader-track"><span></span></div>
+    <p>INITIALIZING EXPERIENCE <b id="load-number">00</b></p>
+  </div>
+
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand magnetic" href="#home" aria-label="NEXORA home">
+      <span class="brand-symbol">N<span>_</span></span>
+      <span class="brand-name">NEXORA<small>DIGITAL CREATOR</small></span>
+    </a>
+    <nav class="main-nav">
+      <a class="nav-link active" href="#home"><i>01</i> HOME</a>
+      <a class="nav-link" href="#about"><i>02</i> ABOUT</a>
+      <a class="nav-link" href="#projects"><i>03</i> PROJECTS</a>
+      <a class="nav-link" href="#skills"><i>04</i> SKILLS</a>
+      <a class="nav-link" href="#contact"><i>05</i> CONTACT</a>
+    </nav>
+    <a class="availability" href="#contact"><span class="status-dot"></span> AVAILABLE FOR WORK</a>
+    <button class="menu-toggle" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow reveal"><span class="eyebrow-line"></span> INDEPENDENT DIGITAL CREATOR <span class="eyebrow-index">/ 001</span></div>
+        <h1 class="hero-title reveal">DESIGNING<br><span class="outline-text">BEYOND</span><br>THE <span class="accent-text">ORDINARY.</span></h1>
+        <p class="hero-description reveal">I build digital experiences where technology, motion and visual storytelling collide.</p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="button button-primary magnetic"><span>EXPLORE WORK</span><b>↗</b></a>
+          <a href="#about" class="text-link">DISCOVER MORE <span>↓</span></a>
+        </div>
+        <div class="hero-meta reveal">
+          <div><span class="meta-label">BASED IN</span><strong>EARTH / ONLINE</strong></div>
+          <div><span class="meta-label">FOCUS</span><strong>DESIGN × DEVELOPMENT</strong></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="hero-visual">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="visual-orbit orbit-three"></div>
+        <div class="core-glow"></div>
+        <div class="core" id="core">
+          <div class="core-inner"><span>N</span><small>NX / 01</small></div>
+        </div>
+        <div class="floating-tag tag-top"><span class="tag-dot"></span> SYSTEM ONLINE</div>
+        <div class="floating-tag tag-bottom">CREATIVE ENGINE <b>v.01</b></div>
+        <div class="crosshair crosshair-a"></div><div class="crosshair crosshair-b"></div>
+        <div class="visual-coordinates">35° 41' 22.4"N<br>139° 41' 30.1"E</div>
+      </div>
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span><div class="scroll-line"><i></i></div><span class="hero-bottom-right">EST. MMXXVI <b>©</b></span>
+      </div>
+      <div class="side-index">NEXORA <span>—</span> PORTFOLIO / 2026</div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal"><span>01 / WHO I AM</span><i></i><span>THE MIND BEHIND THE PIXELS</span></div>
+      <div class="about-layout">
+        <div class="about-title reveal"><p class="micro-label">A DIFFERENT POINT OF VIEW</p><h2>NOT JUST<br>CODE.<br><span class="accent-text">A STATEMENT.</span></h2></div>
+        <div class="about-content reveal">
+          <p class="about-lead">I turn ambitious ideas into digital realities.</p>
+          <p class="muted">From immersive interfaces to functional products, my approach combines a sharp visual language with thoughtful engineering. Every detail has a purpose. Every interaction tells a story.</p>
+          <div class="stats-row">
+            <div><strong data-count="03">00</strong><span>CORE DISCIPLINES</span></div>
+            <div><strong data-count="100">00</strong><span>PERCENT CURIOSITY</span></div>
+            <div><strong data-count="∞">∞</strong><span>IDEAS IN PROGRESS</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="ticker"><div class="ticker-track"><span>CREATIVE THINKING ✳ DIGITAL CRAFT ✳ FUTURE FOCUSED ✳ CREATIVE THINKING ✳ DIGITAL CRAFT ✳ FUTURE FOCUSED ✳</span><span>CREATIVE THINKING ✳ DIGITAL CRAFT ✳ FUTURE FOCUSED ✳ CREATIVE THINKING ✳ DIGITAL CRAFT ✳ FUTURE FOCUSED ✳</span></div></div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading reveal"><span>02 / SELECTED WORK</span><i></i><span>IDEAS MADE VISIBLE</span></div>
+      <div class="projects-intro reveal"><h2>FEATURED<br><span class="outline-text">MISSIONS.</span></h2><p>A selection of concepts and digital experiments.<br>Replace these demo projects with your real work.</p></div>
+      <div class="project-list">
+        <article class="project-card reveal" data-project="01">
+          <div class="project-image project-image-one"><div class="project-art art-one"><div class="art-ring"></div><div class="art-word">NOCTRA</div><span>01 — DIGITAL ATMOSPHERE</span></div><span class="project-view">VIEW CASE ↗</span></div>
+          <div class="project-info"><div><span class="project-number">01 / 03</span><h3>NOCTRA EXPERIENCE</h3></div><div class="project-type">INTERACTIVE DESIGN <span>2026</span></div></div>
+        </article>
+        <article class="project-card reveal" data-project="02">
+          <div class="project-image project-image-two"><div class="project-art art-two"><div class="orb"></div><div class="art-word">RAWAQ</div><span>02 — DIGITAL HOSPITALITY</span></div><span class="project-view">VIEW CASE ↗</span></div>
+          <div class="project-info"><div><span class="project-number">02 / 03</span><h3>RAWAQ DIGITAL</h3></div><div class="project-type">WEB DEVELOPMENT <span>2026</span></div></div>
+        </article>
+        <article class="project-card reveal" data-project="03">
+          <div class="project-image project-image-three"><div class="project-art art-three"><div class="grid-cube"></div><div class="art-word">DIX VAULT</div><span>03 — SYSTEM CONCEPT</span></div><span class="project-view">VIEW CASE ↗</span></div>
+          <div class="project-info"><div><span class="project-number">03 / 03</span><h3>DIX VAULT</h3></div><div class="project-type">TOOLING & UI <span>2026</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-heading reveal"><span>03 / CAPABILITIES</span><i></i><span>TOOLS OF THE TRADE</span></div>
+      <div class="skills-layout">
+        <div class="skills-heading reveal"><p class="micro-label">THE CREATIVE STACK</p><h2>BUILT TO<br><span class="accent-text">CREATE.</span></h2><p class="muted">A multidisciplinary toolkit for shaping ideas into polished digital experiences.</p></div>
+        <div class="skill-matrix reveal">
+          <div class="skill-item"><span>01</span><strong>WEB DESIGN</strong><small>UI / UX / VISUAL SYSTEMS</small><b>✳</b></div>
+          <div class="skill-item"><span>02</span><strong>FRONTEND</strong><small>HTML / CSS / JAVASCRIPT</small><b>⌘</b></div>
+          <div class="skill-item"><span>03</span><strong>MOTION</strong><small>INTERACTION / ANIMATION</small><b>◉</b></div>
+          <div class="skill-item"><span>04</span><strong>APP CONCEPTS</strong><small>PRODUCT / PROTOTYPING</small><b>⌬</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-grid"></div>
+      <div class="section-heading reveal"><span>04 / NEXT TRANSMISSION</span><i></i><span>LET'S BUILD SOMETHING</span></div>
+      <div class="contact-content reveal"><p class="micro-label">HAVE A PROJECT IN MIND?</p><h2>LET'S MAKE<br><span class="outline-text">IT REAL.</span></h2><a class="contact-link magnetic" href="mailto:hello@nexora.studio">HELLO@NEXORA.STUDIO <span>↗</span></a></div>
+      <footer><a class="footer-brand" href="#home">NEXORA<span>_</span></a><span>DESIGNED TO EXIST BEYOND THE SCREEN.</span><span>© 2026 / ALL SYSTEMS NOMINAL</span></footer>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
